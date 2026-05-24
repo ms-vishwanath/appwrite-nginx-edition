@@ -1,0 +1,10 @@
+# Sensitive config — never commit real credentials
+.env
+!.env.example
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
